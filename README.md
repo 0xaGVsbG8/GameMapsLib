@@ -1,6 +1,31 @@
 # Interact Maps
 THE APP RUNS ON PORT 8322
 
+LIVE-DEMO: https://berkehut.ddns.net/GameMapsLib/home
+
+## Showcase
+
+### Home view
+![MapsLib Home view](showcase/mapslib-public-home.png)
+
+
+### Public map view
+![MapsLib Public map view](showcase/mapslib-public-map-view.png)
+
+
+### Admin view of customizing a map
+![MapsLib Admin view of customizing a map](showcase/mapslib-admin-customizing-gamemap.png)
+
+
+### Admin view of adding a marker to the map
+![MapsLib Admin view of adding a marker to the map](showcase/mapslib-admin-adding-marker.png)
+
+
+### Admin view of adding a category for item
+![MapsLib Admin view of adding a category for item](showcase/mapslib-admin-adding-category-for-items.png)
+
+
+
 Interactive maps for games. Admins place markers on uploaded map images, group them into categories, and publish a game so visitors can pan, zoom map and filter locations. The public site only shows games marked as public.
 
 The stack is **Next.js** (UI), **Django REST Framework** (API + auth), **SQLite** (data), and **nginx** (one public port when using Docker).
